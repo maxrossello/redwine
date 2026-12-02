@@ -28,7 +28,7 @@ plugin = Redmine::Plugin.register :redwine do
   name 'Redwine Core'
   author 'Massimo Rossello'
   description 'Redwine profile for Redmine. Contains main customizations and fixes wrt Redmine core code. Defines consistent set of tested plugin versions.'
-  version '7.0.3'
+  version '7.0.3.1'
   url 'https://github.com/maxrossello/redwine.git'
   author_url 'https://github.com/maxrossello'
   requires_redmine :version => '7.0.3'
@@ -43,7 +43,7 @@ supported_plugins = {
     redmine_translation_terms: { tilde_greater_than: '7.0.3', mandatory: false },
     redmine_base_deface:       { version_or_higher:  '7.0.3', mandatory: false },
     redmine_better_overview:   { tilde_greater_than: '7.0.0', mandatory: false },
-    redmine_extended_watchers: { tilde_greater_than: '7.0.0', mandatory: false },
+    redmine_extended_watchers: { tilde_greater_than: '7.0.3', mandatory: false },
     redmine_pluggable_themes:  { tilde_greater_than: '7.0.0', mandatory: false }
 }
 
