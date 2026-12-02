@@ -24,9 +24,11 @@
 
 require_relative '../test_helper'
 
-def test_css_classes_should_include_priority_with_position
-  issue = Issue.new(:priority => IssuePriority.find(8))
-  classes = issue.css_classes.split(' ')
-  priority = IssuePriority.find(8).position
-  assert_include "priority-#{priority}", classes
+class RedwineIssuePriorityTest < ActiveSupport::TestCase
+  def test_css_classes_should_include_priority_with_position
+    issue = Issue.new(:priority => IssuePriority.find(8))
+    classes = issue.css_classes.split(' ')
+    priority = IssuePriority.find(8).position
+    assert_include "priority-#{priority}", classes
+  end
 end
